@@ -1,6 +1,6 @@
 Manifest-Version: 1.0
 Bundle-ManifestVersion: 2
-Bundle-Name: beluga.serverprint.cups
+Bundle-Name: iDempiere Plugin : beluga.serverprint
 Bundle-SymbolicName: beluga.serverprint.provider.cups
 Bundle-Version: 1.0.0.qualifier
 Service-Component: OSGI-INF/*.xml
